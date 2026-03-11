@@ -1,0 +1,36 @@
+{
+  "name": "OpenAI GPT Configuration",
+  "description": "Configuration template for OpenAI GPT models",
+  "provider": "openai",
+  "defaultBaseurl": "https://api.openai.com/v1",
+  "models": [
+    {
+      "name": "GPT-4o",
+      "id": "openai/gpt-4o",
+      "vendor": "OpenAI",
+      "url": "https://api.openai.com/v1/chat/completions",
+      "maxInputTokens": 128000,
+      "maxOutputTokens": 4096,
+      "supportsToolCall": true
+    },
+    {
+      "name": "GPT-4 Turbo",
+      "id": "openai/gpt-4-turbo",
+      "vendor": "OpenAI",
+      "url": "https://api.openai.com/v1/chat/completions",
+      "maxInputTokens": 128000,
+      "maxOutputTokens": 4096,
+      "supportsToolCall": true
+    },
+    {
+      "name": "GPT-3.5 Turbo",
+      "id": "openai/gpt-3.5-turbo",
+      "vendor": "OpenAI",
+      "url": "https://api.openai.com/v1/chat/completions",
+      "maxInputTokens": 16385,
+      "maxOutputTokens": 4096,
+      "supportsToolCall": true
+    }
+  ],
+  "documentation": "https://platform.openai.com/docs/api-reference"
+}

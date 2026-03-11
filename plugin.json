@@ -1,0 +1,101 @@
+{
+  "name": "international-ai-deploy",
+  "displayName": "International AI Deploy",
+  "version": "1.0.0",
+  "description": "A CodeBuddy plugin for easily deploying international AI models (GPT, Claude, Gemini) by just providing baseurl, provider, and api-key.",
+  "author": {
+    "name": "AI Model Integration",
+    "email": "support@example.com"
+  },
+  "publisher": "CodeBuddy Marketplace",
+  "license": "MIT",
+  "homepage": "https://github.com/codebuddy-plugins/international-ai-deploy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codebuddy-plugins/international-ai-deploy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/codebuddy-plugins/international-ai-deploy/issues"
+  },
+  "keywords": [
+    "ai",
+    "gpt",
+    "claude",
+    "gemini",
+    "deploy",
+    "model",
+    "api",
+    "integration"
+  ],
+  "categories": [
+    "AI Tools",
+    "Developer Tools",
+    "API Integration"
+  ],
+  "engines": {
+    "codebuddy": "^1.0.0"
+  },
+  "main": "./dist/extension.js",
+  "scripts": {
+    "build": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {},
+  "contributes": {
+    "commands": [
+      {
+        "command": "international-ai-deploy.addModel",
+        "title": "Add AI Model",
+        "category": "AI Models"
+      },
+      {
+        "command": "international-ai-deploy.configureOpenAI",
+        "title": "Configure OpenAI",
+        "category": "AI Models"
+      },
+      {
+        "command": "international-ai-deploy.configureAnthropic",
+        "title": "Configure Claude (Anthropic)",
+        "category": "AI Models"
+      },
+      {
+        "command": "international-ai-deploy.configureGoogle",
+        "title": "Configure Gemini (Google)",
+        "category": "AI Models"
+      }
+    ],
+    "configuration": {
+      "title": "International AI Deploy",
+      "properties": {
+        "international-ai-deploy.defaultProvider": {
+          "type": "string",
+          "default": "openai",
+          "description": "Default AI model provider",
+          "enum": [
+            "openai",
+            "anthropic",
+            "google",
+            "custom"
+          ]
+        },
+        "international-ai-deploy.autoSave": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically save model configurations"
+        }
+      }
+    }
+  },
+  "activationEvents": [
+    "onCommand:international-ai-deploy.addModel",
+    "onCommand:international-ai-deploy.configureOpenAI",
+    "onCommand:international-ai-deploy.configureAnthropic",
+    "onCommand:international-ai-deploy.configureGoogle"
+  ]
+}

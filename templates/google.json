@@ -1,0 +1,36 @@
+{
+  "name": "Google Gemini Configuration",
+  "description": "Configuration template for Google Gemini models",
+  "provider": "google",
+  "defaultBaseurl": "https://generativelanguage.googleapis.com/v1",
+  "models": [
+    {
+      "name": "Gemini 1.5 Pro",
+      "id": "google/gemini-1.5-pro",
+      "vendor": "Google",
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent",
+      "maxInputTokens": 1000000,
+      "maxOutputTokens": 8192,
+      "supportsToolCall": true
+    },
+    {
+      "name": "Gemini 1.5 Flash",
+      "id": "google/gemini-1.5-flash",
+      "vendor": "Google",
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent",
+      "maxInputTokens": 1000000,
+      "maxOutputTokens": 8192,
+      "supportsToolCall": true
+    },
+    {
+      "name": "Gemini Pro Vision",
+      "id": "google/gemini-pro-vision",
+      "vendor": "Google",
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-pro-vision:generateContent",
+      "maxInputTokens": 30720,
+      "maxOutputTokens": 2048,
+      "supportsToolCall": false
+    }
+  ],
+  "documentation": "https://ai.google.dev/gemini-api/docs"
+}

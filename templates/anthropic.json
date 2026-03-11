@@ -1,0 +1,36 @@
+{
+  "name": "Anthropic Claude Configuration",
+  "description": "Configuration template for Anthropic Claude models",
+  "provider": "anthropic",
+  "defaultBaseurl": "https://api.anthropic.com/v1/messages",
+  "models": [
+    {
+      "name": "Claude 3 Opus",
+      "id": "anthropic/claude-3-opus",
+      "vendor": "Anthropic",
+      "url": "https://api.anthropic.com/v1/messages",
+      "maxInputTokens": 200000,
+      "maxOutputTokens": 4096,
+      "supportsToolCall": true
+    },
+    {
+      "name": "Claude 3 Sonnet",
+      "id": "anthropic/claude-3-sonnet",
+      "vendor": "Anthropic",
+      "url": "https://api.anthropic.com/v1/messages",
+      "maxInputTokens": 200000,
+      "maxOutputTokens": 4096,
+      "supportsToolCall": true
+    },
+    {
+      "name": "Claude 3 Haiku",
+      "id": "anthropic/claude-3-haiku",
+      "vendor": "Anthropic",
+      "url": "https://api.anthropic.com/v1/messages",
+      "maxInputTokens": 200000,
+      "maxOutputTokens": 4096,
+      "supportsToolCall": true
+    }
+  ],
+  "documentation": "https://docs.anthropic.com/claude/reference/getting-started-with-the-api"
+}

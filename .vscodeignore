@@ -1,0 +1,20 @@
+# Ignore these files in packaged extension
+.vscode/**
+.vscode-test/**
+src/**
+.gitignore
+.git/**
+.yarnrc
+.yarn/**
+.vscodeignore
+tsconfig.json
+*.ts
+*.ts.map
+*.log
+node_modules/**
+**/*.ts
+**/tsconfig.json
+*.code-workspace
+dist/**/*.map
+*.zip
+*.vsix

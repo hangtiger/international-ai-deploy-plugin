@@ -1,0 +1,94 @@
+{
+  "name": "international-ai-deploy",
+  "displayName": "International AI Deploy",
+  "description": "Deploy international AI models (GPT, Claude, Gemini) with just baseurl, provider, and api-key",
+  "version": "1.0.0",
+  "author": "AI Model Integration",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codebuddy-plugins/international-ai-deploy.git"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "AI Tools",
+    "Developer Tools"
+  ],
+  "keywords": [
+    "ai",
+    "gpt",
+    "claude",
+    "gemini",
+    "deploy",
+    "model",
+    "api",
+    "codebuddy"
+  ],
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onCommand:international-ai-deploy.addModel",
+    "onCommand:international-ai-deploy.configureOpenAI",
+    "onCommand:international-ai-deploy.configureAnthropic",
+    "onCommand:international-ai-deploy.configureGoogle"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "international-ai-deploy.addModel",
+        "title": "Add AI Model",
+        "category": "AI Models"
+      },
+      {
+        "command": "international-ai-deploy.configureOpenAI",
+        "title": "Configure OpenAI",
+        "category": "AI Models"
+      },
+      {
+        "command": "international-ai-deploy.configureAnthropic",
+        "title": "Configure Claude (Anthropic)",
+        "category": "AI Models"
+      },
+      {
+        "command": "international-ai-deploy.configureGoogle",
+        "title": "Configure Gemini (Google)",
+        "category": "AI Models"
+      }
+    ],
+    "configuration": {
+      "title": "International AI Deploy",
+      "properties": {
+        "international-ai-deploy.defaultProvider": {
+          "type": "string",
+          "default": "openai",
+          "description": "Default AI model provider",
+          "enum": [
+            "openai",
+            "anthropic",
+            "google",
+            "custom"
+          ]
+        },
+        "international-ai-deploy.autoSave": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically save model configurations"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile",
+    "test": "node ./out/test/runTest.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.60.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {}
+}
